@@ -1,0 +1,10 @@
+.env
+.venv/
+data/
+logs/
+знания/на_проверку/
+__pycache__/
+.pytest_cache/
+сотрудники.txt
+support-bot*.zip
+КЛЮЧ_ДЛЯ_СЕРВЕРА.txt

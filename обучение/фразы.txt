@@ -1,0 +1,281 @@
+# Примеры, по которым бот понимает вопрос. Чем больше ваших настоящих фраз, тем лучше.
+# В квадратных скобках тема, ниже фразы. Меняйте в любой момент, перезапуск не нужен.
+# Вместо имени продавца, товара, номера заказа и даты пишите метки: {имя} {товар} {заказ} {дата}
+# Кириллица и латиница для бота одно и то же, опечатки и окончания он прощает.
+
+[продажи]
+сколько продал {имя} {дата}
+сколько продала {имя}
+сколько продаж у {имя} {дата}
+продажи {имя} {дата}
+покажи продажи {дата}
+кто сколько продал {дата}
+кто больше всех продал {дата}
+лучший продавец {дата}
+топ продавцов {дата}
+рейтинг продавцов
+выручка {дата}
+выручка {имя}
+план продаж {имя}
+сколько мы продали {дата}
+сколько продали {товар} {дата}
+сколько {товар} продал {имя}
+итоги продаж {дата}
+{имя} qancha sotdi {дата}
+{имя} nechta sotdi
+{имя} savdosi qancha {дата}
+{имя} sotuvi {дата}
+{дата} savdo qancha
+{дата} qancha savdo bo'ldi
+kim qancha sotdi {дата}
+kim qancha sotgan {дата}
+kim ko'p sotdi {дата}
+eng yaxshi sotuvchi {дата}
+sotuvchilar savdosi {дата}
+sotuvchilar reytingi
+{товар} nechta sotildi {дата}
+savdoni ko'rsating {дата}
+men qancha sotdim {дата}
+
+[заказ]
+что с заказом {заказ}
+проверьте заказ {заказ}
+статус заказа {заказ}
+проведён ли заказ {заказ}
+заказ {заказ} проведен или нет
+заказ отгружен {заказ}
+отгрузили ли {заказ}
+есть реализация по {заказ}
+был возврат по заказу {заказ}
+кто продал заказ {заказ}
+кто продавец по заказу {заказ}
+кто менеджер {заказ}
+какой товар в заказе {заказ}
+чей заказ {заказ}
+эквайринг прошёл по {заказ}
+информация по заказу {заказ}
+{заказ} nima bo'ldi
+{заказ} holati qanday
+{заказ} zakaz o'tkazilganmi
+{заказ} buyurtma holati
+{заказ} provodka bo'ldimi
+{заказ} kim sotgan
+{заказ} sotuvchisi kim
+{заказ} kimning zakazi
+{заказ} qaytarilganmi
+{заказ} vozvrat bo'lganmi
+zakazni tekshirib bering {заказ}
+{заказ} realizatsiya bormi
+
+[заказы клиента]
+заказы клиента
+покажи заказы клиента
+какие заказы у клиента
+найдите заказ клиента по имени
+номер заказа клиента
+у клиента какой номер заказа
+найди заказ на имя
+mijoz buyurtmalari
+mijoz zakazlari
+mijozning zakazini topib bering
+mijozning zakazlari
+klient zakazlari
+zakaz raqamini topib bering mijoz
+
+[долг]
+какой долг по заказу {заказ}
+сколько должен клиент {заказ}
+сколько осталось платить {заказ}
+остаток долга {заказ}
+остаток по заказу {заказ}
+есть ли просрочка {заказ}
+сколько просрочено {заказ}
+когда следующий платёж {заказ}
+график платежей {заказ}
+сколько я должен
+долг клиента
+{заказ} qarzi qancha
+{заказ} qancha qarz qoldi
+{заказ} qoldiq qancha
+{заказ} qancha to'lashi kerak
+{заказ} keyingi to'lov qachon
+{заказ} muddati o'tganmi
+mijozning qarzi qancha
+mijoz qancha qarz
+qarzim qancha qoldi
+{заказ} prosrochka bormi
+
+[оплаты]
+дошла ли оплата {заказ}
+оплата прошла {заказ}
+пришла оплата по заказу {заказ}
+оплатил ли клиент {заказ}
+оплачен ли заказ {заказ}
+заказ оплачен {заказ}
+какие оплаты по заказу {заказ}
+покажи платежи по {заказ}
+я оплатил деньги дошли {заказ}
+видна оплата {заказ}
+{заказ} to'lov tushdimi
+{заказ} to'lov tushganmi
+{заказ} puli tushdimi
+{заказ} to'lovi keldimi
+{заказ} to'laganmi
+{заказ} to'lovlari
+{заказ} qachon to'lagan
+to'lov o'tdimi {заказ}
+men to'ladim pul tushdimi
+
+[склад]
+есть ли {товар}
+есть {товар} в наличии
+{товар} есть на складе
+сколько {товар} на складе
+остаток {товар}
+остатки {товар}
+сколько осталось {товар}
+где есть {товар}
+в каком магазине есть {товар}
+наличие {товар}
+{товар} bormi
+{товар} nechta bor
+{товар} qoldimi
+{товар} nechta qoldi
+{товар} qayerda bor
+{товар} qaysi magazinda bor
+{товар} omborda bormi
+{товар} skladda nechta
+{товар} qoldig'i
+{товар} bor yo'qmi
+
+[закупки]
+пришёл ли приход от поставщика
+приход от
+приход внесли
+внесли ли приход {дата}
+внесена ли счёт-фактура от
+фактура от поставщика проведена
+закупка от поставщика {дата}
+закупки у {дата}
+что закупили у поставщика
+prixod keldimi
+prixod qilinganmi
+prixodi kiritilganmi
+faktura kiritilganmi
+faktura kirdimi
+kirim qilindimi
+kirimi qachon bo'lgan
+postavshikdan nima keldi
+xaridlar {дата}
+
+[курс]
+какой курс доллара
+курс доллара {дата}
+курс {дата}
+какой сейчас курс
+доллар сколько
+dollar kursi qancha
+dollar necha pul
+kurs qancha {дата}
+kurs nechchi
+
+[человек]
+оператор
+позовите оператора
+позовите человека
+соедините с сотрудником
+нужен живой человек
+хочу поговорить с человеком
+жалоба
+хочу пожаловаться
+нужна помощь с программой не работает
+operator
+operator kerak
+odam kerak
+odam bilan gaplashmoqchiman
+xodim bilan bog'lang
+shikoyat
+dastur ishlamayapti
+ishlamayapti yordam bering
+
+[не умею]
+сколько стоит {товар}
+какая цена {товар}
+цена {товар}
+почём {товар}
+какая скидка
+можно скидку
+когда зарплата
+сколько моя зарплата
+дайте доступ
+нужен доступ
+забыл пароль
+себестоимость {товар}
+какая прибыль {дата}
+{товар} narxi qancha
+{товар} qancha turadi
+{товар} necha pul
+chegirma bormi
+oylik qachon
+oylik qachon tushadi
+oyligim qancha
+dostup bering
+ruxsat bering
+parolni unutdim
+
+[привет]
+assalomu alekum
+assalomu aleykum yaxwimisiz
+ассалому алейкум яхшимисиз
+assalomu alaykum yaxshimisila charchamayapsizmi
+ayyom muborak
+привет
+здравствуйте
+добрый день
+доброе утро
+добрый вечер
+салам
+salom
+assalomu alaykum
+assalomu alaykum yaxshimisiz
+qalaysiz
+hayrli kun
+
+[спасибо]
+спасибо
+спасибо большое
+благодарю
+понял
+понятно
+ок
+хорошо
+ясно
+rahmat
+katta rahmat
+tushunarli
+xo'p
+bo'ldi rahmat
+mayli
+
+[кто ты]
+ты бот
+вы бот или человек
+с кем я говорю
+это робот
+кто это
+siz botmisiz
+bu botmi
+kim bilan gaplashyapman
+robotmisiz
+
+[помощь]
+что ты умеешь
+что умеешь
+помощь
+как пользоваться
+что можно спросить
+какие вопросы можно задать
+nima qila olasan
+nimalarni bilasiz
+qanday savol bersam bo'ladi
+yordam
